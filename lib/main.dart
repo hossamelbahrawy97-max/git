@@ -9,8 +9,14 @@ class MyApp  extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      
       debugShowCheckedModeBanner: false,
-
+home: Scaffold(
+  backgroundColor: Colors.green,
+  appBar: AppBar(
+    title: Text('hossam',style: TextStyle(fontSize: 40),),
+  ),
+),
     ) ;
 
   }
