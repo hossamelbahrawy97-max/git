@@ -12,9 +12,12 @@ class MyApp  extends StatelessWidget {
       
       debugShowCheckedModeBanner: false,
 home: Scaffold(
-  backgroundColor: Colors.green,
+  backgroundColor: Colors.teal,
   appBar: AppBar(
     title: Text('hossam',style: TextStyle(fontSize: 40),),
+    actions: [
+      Text('mohammed')
+    ],
   ),
 ),
     ) ;
